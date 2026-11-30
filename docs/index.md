@@ -1,17 +1,27 @@
-# Welcome to MkDocs
-
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
-
-## Commands
-
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
-
-## Project layout
-
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+# Table of Contents
+1. [Introduction](/site/Introduction/)
+    - [Audits](/site/Introduction/#audits)
+        - [FAQ](/site/Introduction/#faq)
+    - [HokieGPS](/site/Introduction/#hokiegps)
+        - [Course Planning](/site/Introduction/#course-planning)
+        - [Career Planning](/site/Introduction/#career-planning)
+    - [Roadmaps](/site/Introduction/#roadmaps)
+    - [Comments](/site/Introduction/#comments)
+2. [HokieGPS](/site/HokieGPS/)
+    - [Creating a HokieGPS](/site/HokieGPS/#creating-a-hokiegps)
+    - [Managing HokieGPS](/site/HokieGPS/#managing-hokiegps)
+    - [Planning Classes with HokieGPS](/site/HokieGPS/#planning-classes-with-hokiegps)
+3. [Audits](/site/Audits/)
+    - [The Audits Menu](/site/Audits/#the-audits-menu)
+    - [Running Audits on your Declared Programs](/site/Audits/#running-audits-on-your-declared-programs)
+    - [Running "What-If" Audits](/site/Audits/#running-what-if-audits)
+    - [Deleting an Audit](/site/Audits/#deleting-an-audit)
+    - [Advanced Settings](/site/Audits/#advanced-settings)
+4. [Course Planning](/site/Course-Planning/)
+    - [Viewing Current Timetables of Classes](/site/Course-Planning/#viewing-current-timetables-of-classes)
+    - [Viewing Historical Timetables of Classes](/site/Course-Planning/#viewing-historical-timetables-of-classes)
+6. [Career Planning](/site/Career-Planning/)
+7. [Roadmaps](/site/Roadmaps/)
+8. [Comments](/site//Roadmaps/)
+    - [Making a Comment](/site/Comments/#making-a-comment)
+    - [Viewing, Editing and Deleting Comments](/site/Comments/#viewing-editing-and-deleting-comments)
