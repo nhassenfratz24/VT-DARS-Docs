@@ -6,9 +6,9 @@ The following guide provides instructions on how to use both of these tools.
 
 ---
 
-## [Audits](/site/Audits/)
+## [Audits](Audits.md)
 This tab allows you to run and manage audits. Audits are checks to see how many of the requirements you meet for a selected course.
-### [FAQ](/site/FAQ/)
+### [FAQ](FAQ.md)
 This tab contains various links to Virginia Tech help pages on various subjects.
 !!! bug "Warning"
         Some if not all features in this tab are defunct. These features may not work as intended:
@@ -16,18 +16,18 @@ This tab contains various links to Virginia Tech help pages on various subjects.
         - Link to "125% In-State Tuition Surcharge"
         - Link to "Course Request & Add/Drop Calendar"
 <br>
-## [HokieGPS](/site/HokieGPS/)
+## [HokieGPS](HokieGPS.md)
 The HokieGPS tab allows you to create HokieGPS plans for a selected major and, optionally, a minor.
-### [Course Planning](/site/Course-Planning/)
+### [Course Planning](Course-Planning.md)
 This tab allows you to access course planning resources outside of DARS
 !!! bug "Warning"
         Some if not all features in this tab are defunct. These features may not work as intended:
         - Link to "Course Registration"
-### [Career Planning](/site/Career-Planning/)
+### [Career Planning](Career-Planning.md)
 !!! bug "Warning"
         This tab is defunct, all links from this tab no longer work.
-## [Roadmaps](/site/Roadmaps/)
+## [Roadmaps](Roadmaps.md)
 !!! bug "Warning"
         This tab is defunct and has no funtionality
-## [Comments](/site/Comments/)
+## [Comments](Comments.md)
 This tab allows you to make comments to either yourself or your advisor, as well as receive comments from your advisor.
