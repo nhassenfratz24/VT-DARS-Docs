@@ -1,5 +1,5 @@
 site_name: DARS and HokieGPS User Guide
-site_url: https://nhassenfratz24.github.io/site
+site_url: https://nhassenfratz24.github.io/VT-DARS-Docs
 theme:
   name: material
 markdown_extensions:
