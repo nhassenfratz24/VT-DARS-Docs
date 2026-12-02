@@ -5,8 +5,8 @@ The HokieGPS tab allows you to create HokieGPSs which allow plan out your future
 ![Screenshot 2026-11-04 010710](https://hackmd.io/_uploads/H1TCsHO6fl.png)
 You should see a screen like this:
 ![Screenshot 2026-11-04 011542](https://hackmd.io/_uploads/SkxxipS_6Gx.png)
-2. Select your current major from the "Program" drop down 
-(You can also select a different major for a What-If HokieGPS) 
+2. Select your current major from the "Program" drop down
+(You can also select a different major for a What-If HokieGPS)
 !!! Tip
     You can press a letter on your keyboard to jump to programs starting with that letter
 
@@ -60,7 +60,7 @@ Once you've created your HokieGPS, you will be taken inside the HokieGPS builder
 
 ![image](https://hackmd.io/_uploads/SJCwCB8hze.png "Image of HokieGPS Builder")
  
-!!! Danger "Important" 
+!!! Danger "Important"
     Make sure to meet with your Academic Advisor to verify your degree requirements. 
 
 The HokieGPS Builder is divided into two main sections. The left panel displays your degree audit and its requirements, while the right panel displays your semester-by-semester plan.
@@ -94,5 +94,5 @@ Repeat this process for each course you want to include in your plan.
 
 
 Each semester displays the total number of planned credit hours. You can expand a semester to view its courses and adjust your plan as needed. Continue adding and organizing courses until your plan accounts for your remaining degree requirements.
-!!! Danger "Important" 
+!!! Danger "Important"
     Before finalizing your plan, verify course prerequisites, availability, and the requirements for your specific catalog year. Adding a course to your HokieGPS does not automatically register you for that course. You must register separately through HokieSPA. Meet with your Academic Advisor to review your plan and confirm that it aligns with your degree requirements.

@@ -1,5 +1,5 @@
 ## The Audits Menu
-To run an audit, navigate to the "Request an Audit" menu. You can open this menu by clicking the "Audits" tab, then clicking the "Request New" subtab that opens underneath. 
+To run an audit, navigate to the "Request an Audit" menu. You can open this menu by clicking the "Audits" tab, then clicking the "Request New" subtab that opens underneath.
 
 ![image](https://hackmd.io/_uploads/By-Ga_S6Ml.png)
 
