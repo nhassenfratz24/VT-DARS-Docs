@@ -3,6 +3,28 @@ site_url: https://nhassenfratz24.github.io/VT-DARS-Docs
 
 theme:
   name: material
+  
+  palette:
+    
+
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: Custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+
+    # Palette toggle for dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: Custom
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    
+
+extra_css:
+  - stylesheets/palette.css
 
 markdown_extensions:
   - admonition

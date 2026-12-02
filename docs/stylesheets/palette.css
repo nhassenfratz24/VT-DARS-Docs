@@ -1,0 +1,15 @@
+:root  > * {
+    --md-primary-fg-color: #861F41;
+}
+
+/* Light mode */
+[data-md-color-scheme="default"] {
+    /*--md-default-fg-color: #000000;*/
+    --md-default-fg-color--light: #000000;
+    --md-typeset-a-color: #861F41;
+}
+
+/* Dark mode */
+[data-md-color-scheme="slate"] {
+    --md-typeset-a-color: #66b2ff;
+}
