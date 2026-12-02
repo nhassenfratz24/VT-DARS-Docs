@@ -28,6 +28,6 @@ This tab allows you to access course planning resources outside of DARS
         This tab is defunct, all links from this tab no longer work.
 ## [Roadmaps](Roadmaps.md)
 !!! bug "Warning"
-        This tab is defunct and has no funtionality
+        This tab is defunct and has no functionality
 ## [Comments](Comments.md)
 This tab allows you to make comments to either yourself or your advisor, as well as receive comments from your advisor.
